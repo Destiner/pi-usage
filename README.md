@@ -1,5 +1,7 @@
 # pi-usage
 
+**Archived:** Development moved to [`Destiner/coding-agents/extensions/pi-usage`](https://github.com/Destiner/coding-agents/tree/main/extensions/pi-usage), a private repository. The source here and the existing public npm releases remain available, but will not receive updates.
+
 A [pi](https://pi.dev) extension that answers "how much of my coding subscriptions have I burned?"
 in one command, across every provider you're signed in to.
 
